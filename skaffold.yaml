@@ -5,7 +5,7 @@ metadata:
   name: todo-app
 build:
   artifacts:
-    - image: 471472/todo-app
+    - image: 471472/todo-app # TODO: Replace it with your own image registry
       platforms:
         - linux/amd64
         - linux/arm64
